@@ -1,0 +1,11 @@
+# cURL Command for Logout Operation
+# Command:
+curl -X GET http://localhost:8000/djangoapp/logout \
+  -b cookies.txt
+
+# Expected Output:
+{
+  "userName": "testuser"
+}
+
+# Status Code: 200 OK

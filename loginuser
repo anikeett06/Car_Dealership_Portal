@@ -1,0 +1,14 @@
+# cURL Command for Login Operation
+# Command:
+curl -X POST http://localhost:8000/api/login/ \
+  -H "Content-Type: application/json" \
+  -d '{"userName": "testuser", "password": "testpass123"}' \
+  -c cookies.txt
+
+# Expected Output:
+{
+  "userName": "testuser",
+  "status": "Authenticated User"
+}
+
+# Status Code: 200 OK
