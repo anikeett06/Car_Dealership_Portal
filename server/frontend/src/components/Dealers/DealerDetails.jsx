@@ -90,7 +90,7 @@ function DealerDetails() {
             </div>
             <div className="col-md-6">
               <p><strong>Phone:</strong> {dealer.phone}</p>
-              <p><strong>Email:</strong> {dealer.email}</p>
+              {dealer.email && <p><strong>Email:</strong> {dealer.email}</p>}
               {dealer.website && (
                 <p>
                   <strong>Website:</strong>{' '}

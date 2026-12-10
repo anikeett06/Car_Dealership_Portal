@@ -53,7 +53,7 @@ class Dealer(models.Model):
     state = models.CharField(max_length=50)
     zip_code = models.CharField(max_length=10)
     phone = models.CharField(max_length=20)
-    email = models.EmailField()
+    email = models.EmailField(blank=True)
     website = models.URLField(blank=True)
     short_desc = models.TextField(blank=True)
     full_desc = models.TextField(blank=True)

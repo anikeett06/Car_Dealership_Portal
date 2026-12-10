@@ -43,11 +43,11 @@ python manage.py createsuperuser
 ```
 Follow the prompts to create an admin account.
 
-### 2.5 Populate Sample Data
+### 2.5 Populate Indian Dealer and Car Data
 ```bash
 python manage.py populate_data
 ```
-This will create sample dealers, car makes, models, and reviews.
+This loads Indian-market car makes and models, plus four Tata Motors showrooms in each of Maharashtra, Gujarat, Karnataka, Tamil Nadu, and Goa. Dealer addresses, phone numbers, and listing links come from Tata Motors' official dealer locator. The command keeps user accounts, replaces the old placeholder dealers and their demo reviews, and can be run again safely. It stops rather than deleting non-demo reviews attached to the old placeholders.
 
 ### 2.6 Start Django Server
 ```bash
